@@ -11,7 +11,7 @@ services:
         condition: service_healthy
 
   db:
-    image: postgres:18-alpine@sha256:4da1a4828be12604092fa55311276f08f9224a74a62dcb4708bd7439e2a03911
+    image: postgres:19-alpine@sha256:2733e4d56b195916b8776e21c56d5505ad8a7c855cd8fba6ee0ec7a65a54e884
     restart: on-failure
     shm_size: 128mb
     ports:
